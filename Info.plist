@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.zzyyio.Island</string>
+<key>CFBundleExecutable</key><string>Island</string>
+<key>CFBundleName</key><string>Island</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>12</string>
+<key>CFBundleShortVersionString</key><string>1.9.2</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSRemindersFullAccessUsageDescription</key><string>在刘海面板显示、新建和完成提醒事项，并与日历中的已排定提醒事项同步。</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>读取所选日历中的待办事件，新建待办并在完成时为标题添加勾号。</string>
+</dict></plist>
